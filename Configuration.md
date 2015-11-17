@@ -21,7 +21,7 @@ A hung servlet simulates a malfunctioning or slow endpoint. Typically useful for
 ## mockMappings
 This section is used to define mock endpoints and is used by mock-servlet. Can have multiple mock endpoint definitions. A typical configuration looks like:  
 
-```
+```yaml
       # The URI of the RESTful endpoint
     - uri : /tests/100
       # HTTP method for this endpoint
