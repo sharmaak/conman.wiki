@@ -1,5 +1,5 @@
 ## Conman Configuration
-Conman uses YAML to define configuration. Configuration file has the following fields. For reference check [sample config file](https://github.com/sharmaak/conman/blob/master/conf/conman-sample.yaml)
+Conman uses YAML to define configuration. Configuration file has the following fields. For reference check [sample config file](https://raw.githubusercontent.com/sharmaak/conman/master/conf/conman.yaml)
 
 ### port
 * This indicate the port on which Jetty will run, aka the application port. 
