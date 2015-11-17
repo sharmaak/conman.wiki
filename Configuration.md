@@ -1,24 +1,27 @@
-# Conman Configuration
+## Conman Configuration
 Conman uses YAML to define configuration.
+
 Configuration file has the following fields
 
-## port
+For reference check [sample config file](https://github.com/sharmaak/conman/blob/master/conf/conman-sample.yaml)
+
+### port
 This indicate the port on which Jetty will run, aka the application port. 
 
-## mockServletUriMappings
+### mockServletUriMappings
 Servlet URI mapping for the mock servlet. Can have multiple mappings. 
 
-## echoServletUriMappings
+### echoServletUriMappings
 Servlet URI mapping for the echo servlet. Can have multiple mappings. 
 
 The echo servlet is used for dissection of HTTP request (your request as seen by a server). 
 
-## hungServletUriMappings
+### hungServletUriMappings
 Servlet URI mapping for the hung servlet. Can have multiple mappings. 
 
 A hung servlet simulates a malfunctioning or slow endpoint. Typically useful for testing socket-timeouts in web applications. 
 
-## mockMappings
+### mockMappings
 This section is used to define mock endpoints and is used by mock-servlet. Can have multiple mock endpoint definitions. A typical configuration looks like:  
 
 ```yaml
